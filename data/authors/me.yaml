@@ -103,9 +103,9 @@ languages:
     level: 5
     label: Native
 
-# awards:
-#   - title: Best Paper Award
-#     awarder: NeurIPS
-#     date: "2022-12-01"
-#     summary: Awarded for groundbreaking work on efficient training of large models.
-#     icon: hero/trophy
+awards:
+  - title: SUNY AI Platform Award
+    awarder: State University of New York (SUNY)
+    date: "2026-12-08"
+    summary: "Awarded $27,984 in computing resources, with Nathan Dahlin, for the project *GPU Accelerated Verification of Flexible Electrical Load Hosting Capacity Estimates*. The project uses GPU computing to verify estimates of how much flexible electrical load a power grid can host."
+    icon: hero/trophy

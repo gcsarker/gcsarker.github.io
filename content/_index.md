@@ -151,6 +151,12 @@ sections:
           - news
     design:
       view: news-list
+    
+  - block: resume-awards
+    id: awards
+    content:
+      title: Awards
+      username: me
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
