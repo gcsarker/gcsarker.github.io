@@ -38,11 +38,18 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        I work on machine learning and deep learning for energy systems, robotics, and assistive technology. My goal is to build data-driven methods that hold up in real-world settings. 
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        **Smart grids and energy.** I develop models for electrical load forecasting, energy prediction in commercial buildings, and detecting false data injection attacks in smart grids. My recent work studies risk-aware hosting capacity for connecting flexible loads to distribution networks.
 
-        Please reach out to collaborate 😃
+        **Robotics and vision-language models.** I explore how vision-language models can guide drones without a map, using only a single camera.
+
+        **Machine learning for solar energy.** I have co-authored work on how machine learning can support the fabrication and performance of photovoltaic systems, including perovskite solar cells.
+
+        **AI for people.** I have also worked on Bangla sentiment classification, adaptive education, and an intelligent glove that helps deaf-blind people recognize banknotes.
+
+        Please reach out to collaborate.
+
     design:
       columns: '1'
   - block: collection
@@ -56,16 +63,49 @@ sections:
     design:
       view: article-grid
       columns: 2
-  - block: collection
+  - block: markdown
     content:
       title: Recent Publications
       text: ''
+    design:
+      spacing:
+        padding: ['4rem', 0, 0, 0]
+  - block: collection
+    content:
+      title: '<span class="text-xl">Preprints</span>'
+      count: 0
       filters:
         folders:
           - publications
-        exclude_featured: false
+        publication_type: article
     design:
       view: citation
+      spacing:
+        padding: ['1rem', 0, '1rem', 0]
+  - block: collection
+    content:
+      title: '<span class="text-xl">Conference Papers</span>'
+      count: 0
+      filters:
+        folders:
+          - publications
+        publication_type: paper-conference
+    design:
+      view: citation
+      spacing:
+        padding: ['1rem', 0, '1rem', 0]
+  - block: collection
+    content:
+      title: '<span class="text-xl">Journal Articles</span>'
+      count: 0
+      filters:
+        folders:
+          - publications
+        publication_type: article-journal
+    design:
+      view: citation
+      spacing:
+        padding: ['1rem', 0, '1rem', 0]
   - block: collection
     id: talks
     content:

@@ -1,0 +1,16 @@
+/* Publications: less space under headings, and numbered papers */
+.container:has(> .flex > .view-citation) {
+  margin-top: 0 !important;
+  counter-reset: paper;
+}
+.view-citation {
+  position: relative;
+  padding-left: 2.5rem;
+  counter-increment: paper;
+}
+.view-citation::before {
+  content: counter(paper) ".";
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+}

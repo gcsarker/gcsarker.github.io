@@ -2,85 +2,82 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
+  display: Gobinda Chandra Sarker
+  given: Gobinda Chandra
+  family: Sarker
   alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
   pronouns: he/him
 postnominals:
-  - PhD
-  - MIEEE
 status:
   icon: "☕️"
-role: Senior AI Research Scientist
+role: PhD Student & Graduate Research Assistant
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  I am a Ph.D. student in Electrical and Computer Engineering at the University at Albany, SUNY. 
+  My research focuses on reinforcement learning and optimization for intelligent decision-making in dynamic and non-stationary environments. 
+  I am particularly interested in non-stationary reinforcement learning, continual learning, representation learning, 
+  and their theoretical foundations. My research also explores optimization and machine learning applications in power and energy systems.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: University at Albany, SUNY
+    url: https://www.albany.edu/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
+    url: mailto:gsarker@albany.edu
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
+  # - icon: brands/x
+  #   url: https://x.com/example
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/gcsarker
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: https://www.linkedin.com/in/gcsarker/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
+    url: https://scholar.google.com/citations?user=ictMgEEAAAAJ&hl=en
   - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://orcid.org/0000-0002-8896-6728
 
 interests:
-  - Large Language Models
-  - Computer Vision
+  - Machine Learning
   - Reinforcement Learning
-  - AI Ethics
+  - Optimization
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
-    summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+  - degree: PhD Electrical & Computer Engineering (Ongoing)
+    institution: University at Albany, SUNY
+    start: 2025
+    end: Present
+    # summary: |
+    #   Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
+    # button:
+    #   text: Download dissertation
+    #   url: /resume.pdf
+    #   icon: hero/arrow-down-tray
+  - degree: MS Robotics & Mechatronics Engineering 
+    institution: University at Dhaka, Bangladesh
+    start: 2023
+    end: 2025
+  - degree: BS Electrical & Electronic Engineering
+    institution: University at Dhaka, Bangladesh
+    start: 2017
+    end: 2022
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Graduate Research Assistant
+    org: University at Albany, SUNY
+    start: 2025-08-25
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Research in non-stationary RL, Multi-Agent Systems, Optimization, Energy & Power Systems.
+    # button:
+    #   text: View portfolio
+    #   url: /
+    #   icon: hero/arrow-down-tray
+  - role: Data Operations Analyst
+    org: Commure
+    start: 2025-01-27
+    end: 2025-07-24
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Data analysis for Revenue Cycle Management in healthcare industry.
 
 skills:
   - name: Technical Skills
@@ -89,28 +86,27 @@ skills:
         level: 5
       - label: Machine Learning
         level: 5
-      - label: Cloud Computing
-        level: 4
+      
   - name: Research & Communication
     items:
       - label: Academic Writing
         level: 5
       - label: Conference Presentations
         level: 4
-      - label: Grant Proposals
-        level: 4
+      # - label: Grant Proposals
+      #   level: 4
 
 languages:
   - name: English
-    level: 5
-    label: Native
-  - name: Spanish
     level: 4
     label: Fluent
+  - name: Bengali
+    level: 5
+    label: Native
 
-awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+# awards:
+#   - title: Best Paper Award
+#     awarder: NeurIPS
+#     date: "2022-12-01"
+#     summary: Awarded for groundbreaking work on efficient training of large models.
+#     icon: hero/trophy
