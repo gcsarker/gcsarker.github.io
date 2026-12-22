@@ -1,6 +1,6 @@
 ---
 title: Teaching
-summary: Teaching courses
+summary: My teaching
 type: landing
 
 cascade:
@@ -15,10 +15,12 @@ sections:
     id: teaching
     content:
       title: Teaching
+      count: 0
       filters:
-        tag: Teaching
+        folders:
+          - teaching
         kinds:
-          - section
+          - page
     design:
       view: article-grid
       show_read_time: false
