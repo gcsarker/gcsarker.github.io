@@ -48,3 +48,15 @@ main .max-w-prose.grid > div:nth-child(2) {
 #teaching a {
   pointer-events: none;
 }
+/* Pages with figures: wider text and images */
+.page-body .prose:has(figure) {
+  max-width: 60rem;
+}
+.page-body .prose figure img {
+  width: 100%;
+}
+@media (min-width: 1024px) {
+  .page-body:has(.prose figure) :is(.hb-toc, .hb-sidebar-container) {
+    display: none;
+  }
+}
