@@ -1,22 +1,22 @@
 ---
-title: Courses
-summary: My courses
+title: Teaching
+summary: Teaching courses
 type: landing
 
 cascade:
   - target:
-      path: '{/courses/*/**}'
+      path: '{/teaching/*/**}'
     type: docs
     params:
       show_breadcrumb: true
 
 sections:
   - block: collection
-    id: courses
+    id: teaching
     content:
-      title: Courses
+      title: Teaching
       filters:
-        tag: Course
+        tag: Teaching
         kinds:
           - section
     design:

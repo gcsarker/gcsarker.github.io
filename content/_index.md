@@ -106,15 +106,15 @@ sections:
       view: citation
       spacing:
         padding: ['1rem', 0, '1rem', 0]
-  - block: collection
-    id: talks
-    content:
-      title: Recent & Upcoming Talks
-      filters:
-        folders:
-          - events
-    design:
-      view: card
+  # - block: collection
+  #   id: talks
+  #   content:
+  #     title: Recent & Upcoming Talks
+  #     filters:
+  #       folders:
+  #         - events
+  #   design:
+  #     view: card
   - block: collection
     id: news
     content:
@@ -122,7 +122,7 @@ sections:
       subtitle: ''
       text: ''
       # Page type to display. E.g. post, talk, publication...
-      page_type: blog
+      page_type: news
       # Choose how many pages you would like to display (0 = all pages)
       count: 10
       # Filter on criteria
