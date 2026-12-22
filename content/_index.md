@@ -16,10 +16,12 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: ''
+        about: 'About Me'
         education: ''
         interests: ''
     design:
+      biography:
+        style: 'text-align: justify; hyphens: auto;'
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:
         gradient_mesh:
@@ -35,23 +37,18 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: '📚 My Research'
+      title: '📚 Research Area'
       subtitle: ''
       text: |-
-        I work on machine learning and deep learning for energy systems, robotics, and assistive technology. My goal is to build data-driven methods that hold up in real-world settings. 
+        My current research focuses on non-stationarity in reinforcement learning (RL). Markov decision processes typically assume that the environment's dynamics and rewards stay fixed over time, but real-world settings often violate this assumption. For instance, traffic patterns shift after a road closure and wind changes how a drone responds to the same command. I explore how to make RL algorithms robust to such changes.
 
-        **Smart grids and energy.** I develop models for electrical load forecasting, energy prediction in commercial buildings, and detecting false data injection attacks in smart grids. My recent work studies risk-aware hosting capacity for connecting flexible loads to distribution networks.
+        My prior work applied machine learning and optimization to energy systems and robotics, with the goal of building data-driven methods that hold up in the real world. I developed models for electrical load forecasting, energy prediction in commercial buildings, and detection of false data injection attacks in smart grids. I also explored how vision-language models can guide drones using a single camera and no map. More recently, I studied risk-aware hosting capacity for connecting flexible loads to distribution networks.
 
-        **Robotics and vision-language models.** I explore how vision-language models can guide drones without a map, using only a single camera.
-
-        **Machine learning for solar energy.** I have co-authored work on how machine learning can support the fabrication and performance of photovoltaic systems, including perovskite solar cells.
-
-        **AI for people.** I have also worked on Bangla sentiment classification, adaptive education, and an intelligent glove that helps deaf-blind people recognize banknotes.
-
-        Please reach out to collaborate.
+        ***If your interests overlap with mine, please reach out. I'm always happy to collaborate.***
 
     design:
       columns: '1'
+      css_class: my-research
   - block: collection
     id: papers
     content:
@@ -115,35 +112,45 @@ sections:
   #         - events
   #   design:
   #     view: card
+  # - block: collection
+  #   id: news
+  #   content:
+  #     title: Recent News
+  #     subtitle: ''
+  #     text: ''
+  #     # Page type to display. E.g. post, talk, publication...
+  #     page_type: news
+  #     # Choose how many pages you would like to display (0 = all pages)
+  #     count: 10
+  #     # Filter on criteria
+  #     filters:
+  #       author: ''
+  #       category: ''
+  #       tag: ''
+  #       exclude_featured: false
+  #       exclude_future: false
+  #       exclude_past: false
+  #       publication_type: ''
+  #     # Choose how many pages you would like to offset by
+  #     offset: 0
+  #     # Page order: descending (desc) or ascending (asc) date.
+  #     order: desc
+  #   design:
+  #     # Choose a layout view
+  #     view: card
+  #     # Reduce spacing
+  #     spacing:
+  #       padding: [0, 0, 0, 0]
   - block: collection
     id: news
     content:
       title: Recent News
-      subtitle: ''
-      text: ''
-      # Page type to display. E.g. post, talk, publication...
-      page_type: news
-      # Choose how many pages you would like to display (0 = all pages)
       count: 10
-      # Filter on criteria
       filters:
-        author: ''
-        category: ''
-        tag: ''
-        exclude_featured: false
-        exclude_future: false
-        exclude_past: false
-        publication_type: ''
-      # Choose how many pages you would like to offset by
-      offset: 0
-      # Page order: descending (desc) or ascending (asc) date.
-      order: desc
+        folders:
+          - news
     design:
-      # Choose a layout view
-      view: card
-      # Reduce spacing
-      spacing:
-        padding: [0, 0, 0, 0]
+      view: news-list
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:

@@ -14,3 +14,37 @@
   left: 0;
   font-weight: 600;
 }
+/* My Research: wider, justified text */
+.my-research .max-w-prose {
+  max-width: 56rem;
+}
+.my-research .prose p {
+  text-align: justify;
+  hyphens: auto;
+}
+/* Paper pages: wider details, justified abstract */
+main .max-w-prose.grid {
+  max-width: 56rem;
+}
+main .max-w-prose.grid > div:nth-child(2) {
+  text-align: justify;
+  hyphens: auto;
+}
+/* Paper pages: remove the side columns so the text can use the space */
+@media (min-width: 1024px) {
+  .page-body:has(main .max-w-prose.grid) :is(.hb-toc, .hb-sidebar-container) {
+    display: none;
+  }
+}
+/* Author boxes: one "Authors" headline, less space between authors */
+.flex.pt-12.pb-4 + .flex.pt-12.pb-4 {
+  padding-top: 0;
+}
+.flex.pt-12.pb-4 + .flex.pt-12.pb-4 .uppercase {
+  display: none;
+}
+/* Teaching: cards are not clickable */
+#teaching .group,
+#teaching a {
+  pointer-events: none;
+}

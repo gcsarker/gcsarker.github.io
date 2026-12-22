@@ -13,6 +13,10 @@ abstract: "The increasing penetration of flexible loads, such as electric vehicl
 tags:
   - "Smart Grid"
   - "Optimization"
+links:
+  - type: code
+    label: GitHub
+    url: https://github.com/gcsarker/flexible_load_hosting
 featured: true
 hugoblox:
   ids:

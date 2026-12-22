@@ -16,6 +16,10 @@ abstract: "Autonomous vehicles, such as Unmanned Aerial Vehicles (UAVs), have th
 tags:
   - "Robotics"
   - "Vision-Language Models"
+links:
+  - type: code
+    label: GitHub
+    url: https://github.com/gcsarker/vlm_nav
 featured: true
 hugoblox:
   ids:

@@ -1,0 +1,10 @@
+schema: hugoblox/author/v1
+slug: nathan-dahlin
+name:
+  display: Nathan Dahlin
+  given: Nathan
+  family: Dahlin
+links:
+  - icon: hero/link
+    url: https://sites.google.com/view/nathan-dahlin/home?pli=1&authuser=0
+    label: Website

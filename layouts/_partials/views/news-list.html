@@ -1,0 +1,6 @@
+{{ $item := .item }}
+<div class="view-citation">
+  {{ if $item.Plain }}<a class="underline" href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>{{ else }}{{ $item.Title }}{{ end }}.
+  {{ with $item.Params.summary }}{{ . | $item.RenderString }}{{ end }}
+  <em>{{ $item.Date.Format "Jan 2, 2006" }}</em>
+</div>

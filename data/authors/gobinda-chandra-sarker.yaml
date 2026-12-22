@@ -4,3 +4,7 @@ name:
   display: Gobinda Chandra Sarker
   given: Gobinda Chandra
   family: Sarker
+links:
+  - icon: hero/link
+    url: /
+    label: Website

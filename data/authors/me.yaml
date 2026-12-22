@@ -13,10 +13,9 @@ status:
   icon: "☕️"
 role: PhD Student & Graduate Research Assistant
 bio: |
-  I am a Ph.D. student in Electrical and Computer Engineering at the University at Albany, SUNY. 
+  I am pursuing a Ph.D. in Electrical and Computer Engineering at the University at Albany, SUNY. 
   My research focuses on reinforcement learning and optimization for intelligent decision-making in dynamic and non-stationary environments. 
-  I am particularly interested in non-stationary reinforcement learning, continual learning, representation learning, 
-  and their theoretical foundations. My research also explores optimization and machine learning applications in power and energy systems.
+  I also explore optimization and machine learning applications in power systems.
 
 affiliations:
   - name: University at Albany, SUNY
