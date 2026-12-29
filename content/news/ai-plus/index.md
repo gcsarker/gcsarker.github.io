@@ -16,7 +16,7 @@ links:
     url: https://github.com/gcsarker/uclr
 ---
 
-I presented a poster on risk-aware hosting capacity for flexible loads at the Northeast Systems and Control Workshop 2026, held at Princeton University.
+My poster on Learning structured latent on Non-Stationary Reinforcement learning, held at ETEC, UALBANY.
 
 ## Poster
 

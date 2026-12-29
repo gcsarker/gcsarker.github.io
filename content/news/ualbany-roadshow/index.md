@@ -11,7 +11,3 @@ links:
 ---
 
 I took part in the UAlbany Tech Roadshow 2026 in Schoharie, NY. The event connected UAlbany researchers with local stakeholders through the Schoharie Economic Enterprise Corporation.
-
-## Photos
-
-{{< figure src="photo.jpg" alt="UAlbany Tech Roadshow 2026 in Schoharie" >}}

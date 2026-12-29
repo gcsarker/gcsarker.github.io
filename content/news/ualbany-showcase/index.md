@@ -16,7 +16,7 @@ links:
     url: https://github.com/gcsarker/flexible_load_hosting
 ---
 
-I presented a poster on flexible load hosting capacity analysis at UAlbany Showcase 2026.
+My poster on flexible load hosting capacity analysis at UAlbany Showcase 2026.
 
 ## Poster
 
